@@ -29,6 +29,8 @@ A Home Assistant integration that shows games, results and standings from the Sw
 
 ## Installation
 
+Requires Home Assistant 2025.8 or newer.
+
 ### Marketplace (recommended)
 
 1. Go to **Settings → Marketplace → Custom repositories**.
