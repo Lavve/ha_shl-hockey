@@ -33,6 +33,10 @@ Requires Home Assistant 2025.8 or newer.
 
 ### Marketplace (recommended)
 
+[![Open your Home Assistant instance and add this repository.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Lavve&repository=ha_shl-hockey&category=integration)
+
+Or add it by hand:
+
 1. Go to **Settings → Marketplace → Custom repositories**.
 2. Add `https://github.com/Lavve/ha_shl-hockey` with the type **Integration**.
 3. Find **SHL 🏒 Swedish Hockey League (unofficial)** and install it.
