@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please keep in mind that this integration intentionally does **not** offer live scores or more frequent polling, to be gentle with shl.se.
+        Please keep in mind that this integration intentionally does **not** poll shl.se more often, to be gentle with it. Live updates use SHL's own stream and can be turned on per team.
 
   - type: textarea
     id: problem
