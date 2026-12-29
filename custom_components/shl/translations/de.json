@@ -1,0 +1,260 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Teams auswählen",
+                "description": "Wähle deine Lieblingsteams aus. Die Daten werden über eine inoffizielle API von shl.se abgerufen.",
+                "data": {
+                    "teams": "Lieblingsteams"
+                },
+                "data_description": {
+                    "teams": "Wenn diese Teams spielen, werden die Daten häufiger abgerufen."
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Keine Verbindung zu shl.se möglich. Versuche es später erneut.",
+            "no_teams": "Wähle mindestens ein Team aus."
+        },
+        "abort": {
+            "single_instance_allowed": "Bereits eingerichtet. Es ist nur eine Konfiguration möglich."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "SHL-Optionen",
+                "data": {
+                    "teams": "Lieblingsteams"
+                },
+                "data_description": {
+                    "teams": "Wenn diese Teams spielen, werden die Daten häufiger abgerufen."
+                }
+            }
+        },
+        "error": {
+            "no_teams": "Wähle mindestens ein Team aus."
+        }
+    },
+    "entity": {
+        "calendar": {
+            "games": {
+                "name": "Spiele"
+            }
+        },
+        "event": {
+            "goal": {
+                "name": "Tor",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "goal_for": "Eigener Treffer",
+                            "goal_against": "Gegentor"
+                        }
+                    },
+                    "team": {
+                        "name": "Erfolgreiches Team"
+                    },
+                    "home_team": {
+                        "name": "Heimteam"
+                    },
+                    "away_team": {
+                        "name": "Auswärtsteam"
+                    },
+                    "home_score": {
+                        "name": "Tore des Heimteams"
+                    },
+                    "away_score": {
+                        "name": "Tore des Auswärtsteams"
+                    },
+                    "scorer": {
+                        "name": "Torschütze"
+                    },
+                    "assists": {
+                        "name": "Vorlagen"
+                    },
+                    "period": {
+                        "name": "Spielabschnitt"
+                    },
+                    "clock": {
+                        "name": "Spielzeit"
+                    },
+                    "strength": {
+                        "name": "Spielerzahl auf dem Eis"
+                    }
+                }
+            }
+        },
+        "number": {
+            "live_delay": {
+                "name": "Verzögerung der Live-Daten"
+            }
+        },
+        "sensor": {
+            "next_game": {
+                "name": "Nächstes Spiel",
+                "state_attributes": {
+                    "status": {
+                        "name": "Status",
+                        "state": {
+                            "upcoming": "Bevorstehend",
+                            "in_progress": "Läuft"
+                        }
+                    },
+                    "opponent": {
+                        "name": "Gegner"
+                    },
+                    "opponent_logo": {
+                        "name": "Logo des Gegners"
+                    },
+                    "home_game": {
+                        "name": "Heimspiel"
+                    },
+                    "venue": {
+                        "name": "Spielstätte"
+                    },
+                    "home_team": {
+                        "name": "Heimteam"
+                    },
+                    "away_team": {
+                        "name": "Auswärtsteam"
+                    },
+                    "home_logo": {
+                        "name": "Logo des Heimteams"
+                    },
+                    "away_logo": {
+                        "name": "Logo des Auswärtsteams"
+                    },
+                    "home_score": {
+                        "name": "Tore des Heimteams"
+                    },
+                    "away_score": {
+                        "name": "Tore des Auswärtsteams"
+                    },
+                    "period": {
+                        "name": "Spielabschnitt"
+                    },
+                    "clock": {
+                        "name": "Spielzeit"
+                    },
+                    "live_state": {
+                        "name": "Spielphase",
+                        "state": {
+                            "ongoing": "Laufendes Spiel",
+                            "period_break": "Drittelpause",
+                            "overtime": "Verlängerung",
+                            "shootout": "Penaltyschießen",
+                            "ended": "Beendet"
+                        }
+                    }
+                }
+            },
+            "last_game": {
+                "name": "Letztes Spiel",
+                "state": {
+                    "win": "Sieg",
+                    "loss": "Niederlage",
+                    "overtime_win": "Sieg nach Verlängerung",
+                    "overtime_loss": "Niederlage nach Verlängerung",
+                    "shootout_win": "Sieg im Penaltyschießen",
+                    "shootout_loss": "Niederlage im Penaltyschießen"
+                },
+                "state_attributes": {
+                    "start": {
+                        "name": "Beginn"
+                    },
+                    "opponent": {
+                        "name": "Gegner"
+                    },
+                    "opponent_logo": {
+                        "name": "Logo des Gegners"
+                    },
+                    "home_game": {
+                        "name": "Heimspiel"
+                    },
+                    "venue": {
+                        "name": "Spielstätte"
+                    },
+                    "home_team": {
+                        "name": "Heimteam"
+                    },
+                    "away_team": {
+                        "name": "Auswärtsteam"
+                    },
+                    "home_logo": {
+                        "name": "Logo des Heimteams"
+                    },
+                    "away_logo": {
+                        "name": "Logo des Auswärtsteams"
+                    },
+                    "home_score": {
+                        "name": "Tore des Heimteams"
+                    },
+                    "away_score": {
+                        "name": "Tore des Auswärtsteams"
+                    }
+                }
+            },
+            "position": {
+                "name": "Platz",
+                "state_attributes": {
+                    "points": {
+                        "name": "Punkte"
+                    },
+                    "games_played": {
+                        "name": "Gespielte Partien"
+                    },
+                    "wins": {
+                        "name": "Siege"
+                    },
+                    "overtime_wins": {
+                        "name": "Siege nach Verlängerung"
+                    },
+                    "overtime_losses": {
+                        "name": "Niederlagen nach Verlängerung"
+                    },
+                    "losses": {
+                        "name": "Niederlagen"
+                    },
+                    "goals_for": {
+                        "name": "Erzielte Tore"
+                    },
+                    "goals_against": {
+                        "name": "Gegentore"
+                    },
+                    "goal_difference": {
+                        "name": "Tordifferenz"
+                    }
+                }
+            },
+            "games": {
+                "name": "Gespielte Partien",
+                "state_attributes": {
+                    "games": {
+                        "name": "Spiele"
+                    }
+                }
+            },
+            "standings": {
+                "name": "Tabellenstand",
+                "state_attributes": {
+                    "source": {
+                        "name": "Quelle",
+                        "state": {
+                            "official": "SHL",
+                            "calculated": "Aus Ergebnissen berechnet"
+                        }
+                    },
+                    "table": {
+                        "name": "Tabelle"
+                    }
+                }
+            }
+        },
+        "switch": {
+            "live_updates": {
+                "name": "Live-Aktualisierungen"
+            }
+        }
+    }
+}
